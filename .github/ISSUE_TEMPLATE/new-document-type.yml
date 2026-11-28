@@ -1,0 +1,17 @@
+name: Support a new document type
+description: Suggest a document the skill should understand
+labels: [enhancement]
+body:
+  - type: input
+    id: doc-type
+    attributes:
+      label: Document type
+      placeholder: e.g. property tax bill, school fee receipt, vehicle RC
+    validations:
+      required: true
+  - type: textarea
+    id: confusing
+    attributes:
+      label: What do people usually find confusing or get cheated on in this document?
+    validations:
+      required: true

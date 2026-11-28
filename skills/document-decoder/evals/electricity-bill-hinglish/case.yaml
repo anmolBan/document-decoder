@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: electricity-bill-hinglish
+expected_outcome: |
+  Answers in Hinglish (Roman script). Explains the bill rose because of higher (average/estimated) units falling into higher slabs plus Rs 1,180 arrears and a late surcharge. Notices the reading is an AVERAGE/estimated one (ADF), not an actual reading, and that the last payment of Rs 1,239 on 14-10-2026 may already cover the arrears, so the arrears look questionable. Checks the arithmetic: 2,790.90 + 1,180 + 59 = 4,029.90, not 4,389.90, a Rs 360 mismatch. Gives the due date 15-11-2026 and next steps (check the meter, complain with the payment reference).
+context:
+  scaffold_script: place-files.sh

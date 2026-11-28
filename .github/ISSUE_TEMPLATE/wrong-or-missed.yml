@@ -1,0 +1,24 @@
+name: The skill got something wrong or missed something
+description: An explanation was wrong, a red flag was missed, or the language was off
+labels: [accuracy]
+body:
+  - type: markdown
+    attributes:
+      value: "⚠️ Please do NOT paste real personal documents. Describe the document or share a fictional version."
+  - type: input
+    id: doc-type
+    attributes:
+      label: Document type
+      placeholder: e.g. electricity bill from MSEDCL, health insurance policy, rent agreement in Bengaluru
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What did the skill say, and what should it have said?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source for the correct information (if any)

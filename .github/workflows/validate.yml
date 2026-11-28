@@ -1,0 +1,30 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate skill
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate structure and package
+        run: python tools/validate.py --package dist
+
+      - name: Upload claude.ai zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: document-decoder
+          path: dist/document-decoder.zip

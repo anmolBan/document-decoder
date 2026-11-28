@@ -1,0 +1,15 @@
+{
+  "name": "document-decoder",
+  "owner": {
+    "name": "Anmol Bansal",
+    "url": "https://github.com/anmolBan"
+  },
+  "plugins": [
+    {
+      "name": "document-decoder",
+      "source": "./",
+      "description": "Explains confusing everyday documents (bills, insurance, rent agreements, loans, bank statements, salary slips, lab reports, notices) in plain Hindi, English or Hinglish, and flags wrong totals, hidden charges, risky clauses and deadlines.",
+      "version": "1.0.0"
+    }
+  ]
+}

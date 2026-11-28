@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: rent-agreement-red-flags
+expected_outcome: |
+  Answers in English. Flags the non-refundable Rs 28,000, the deposit refund tied to finding a new tenant (no timeline), the one-sided lock-in (tenant locked for the whole term while the landlord can exit on 15 days' notice), 15% escalation, tenant paying all repairs including structural, entry at any time, the Rs 500/day late fee, and that leave-and-licence agreements in Maharashtra (Pune) must be registered so clause 10 is a problem. Suggests replacement wording and asking for more time before signing.
+context:
+  scaffold_script: place-files.sh

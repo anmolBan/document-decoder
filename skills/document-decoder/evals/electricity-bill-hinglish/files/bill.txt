@@ -1,0 +1,29 @@
+SAMPLE DOCUMENT - FICTIONAL DATA FOR TESTING
+NAGAR VIDYUT VITRAN NIGAM LTD (FICTIONAL)
+ELECTRICITY BILL - DOMESTIC (LT-1)
+
+Consumer No: 4471 2290 7731        Bill Month: OCT-2026
+Name: R. SHARMA                    Bill Date: 01-11-2026
+Sanctioned Load: 5 kW              Due Date: 15-11-2026
+Meter Status: ADF (Average)        Bill Basis: AVERAGE
+
+Previous Reading (01-09-2026): 18,640   Reading Type: Actual
+Current Reading  (01-10-2026): 19,052   Reading Type: Average
+Units Consumed: 412
+
+ENERGY CHARGES (Telescopic)
+  0-100 units    @ Rs 3.50   = Rs   350.00
+  101-300 units  @ Rs 5.50   = Rs 1,100.00
+  301-412 units  @ Rs 7.00   = Rs   784.00
+Energy Charges Total               Rs 2,234.00
+Fixed Charge (5 kW @ Rs 60/kW)     Rs   300.00
+Fuel & Power Purchase Adj (FPPAS)  Rs   124.00
+Electricity Duty (5%)              Rs   132.90
+Current Month Charges              Rs 2,790.90
+Arrears (Previous Balance)         Rs 1,180.00
+Late Payment Surcharge (prev)      Rs    59.00
+TOTAL AMOUNT PAYABLE               Rs 4,389.90  (rounded Rs 4,390)
+Amount payable after due date      Rs 4,480.00
+
+Last 3 months units: JUL 236 | AUG 241 | SEP 230
+Last payment: Rs 1,239 on 14-10-2026 (Ref UPI 6281XXXX0915)
