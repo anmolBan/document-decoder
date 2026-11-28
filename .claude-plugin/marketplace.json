@@ -1,5 +1,6 @@
 {
   "name": "document-decoder",
+  "description": "Claude skill that explains everyday documents in plain Hindi, English or Hinglish and catches wrong totals, hidden charges, risky clauses and deadlines.",
   "owner": {
     "name": "Anmol Bansal",
     "url": "https://github.com/anmolBan"
